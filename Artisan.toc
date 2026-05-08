@@ -1,0 +1,11 @@
+## Interface: 30300
+## Title: Artisan
+## Notes: Compact window for your professions
+## Version: 3.0
+## Author: Spith
+
+## SavedVariables: ArtisanConfig
+## SavedVariablesPerCharacter: ArtisanCustom
+
+Artisan.xml
+ArtisanEditor.xml
