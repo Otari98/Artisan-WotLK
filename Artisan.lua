@@ -13,26 +13,25 @@ ArtisanConfig = {}
 ArtisanCustom = {}
 
 BINDING_HEADER_ARTISAN_TITLE = "Artisan Bindings"
-BINDING_NAME_ARTISAN_CREATE = "Create"
-BINDING_NAME_ARTISAN_CREATE_ALL = "Create All"
+BINDING_NAME_ARTISAN_CREATE = CREATE
+BINDING_NAME_ARTISAN_CREATE_ALL = CREATE_ALL
 
 local BLUE_FONT_COLOR_CODE = "|cff0070de"
 local MAX_TABS = 7
 local MAX_SKILLS = 12
 
 local TabsOrder = {
-    "Alchemy",
-    "Blacksmithing",
-    "Enchanting",
-    "Engineering",
-    "Leatherworking",
-    "Tailoring",
-    "Inscription",
-    "Jewelcrafting",
-    "Smelting",
-    "First Aid",
-    "Cooking",
-    "Poisons",
+    (GetSpellInfo(2259)),  -- "Alchemy"
+    (GetSpellInfo(2018)),  -- "Blacksmithing"
+    (GetSpellInfo(7411)),  -- "Enchanting"
+    (GetSpellInfo(4036)),  -- "Engineering"
+    (GetSpellInfo(2108)),  -- "Leatherworking"
+    (GetSpellInfo(3908)),  -- "Tailoring"
+    (GetSpellInfo(45357)), -- "Inscription"
+    (GetSpellInfo(25229)), -- "Jewelcrafting"
+    (GetSpellInfo(2656)),  -- "Smelting"
+    (GetSpellInfo(3273)),  -- "First Aid"
+    (GetSpellInfo(2550)),  -- "Cooking"
 }
 
 EnableAddOn("Blizzard_TradeSkillUI")
